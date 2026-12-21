@@ -72,7 +72,7 @@ function topbar(){
  const dark=db.theme==='dark';
  document.documentElement.dataset.theme=db.theme;
  header.innerHTML=`<div class="wrap top">
- ${btn('home','<img src="logo.svg" alt="">专升本题库','brand')}
+ ${btn('home','<img src="logo.svg" alt="">专升本题库<span>福建省理工类</span>','brand')}
  <nav>${tabs.map((t,i)=>btn('tab:'+i,icon(tabIcons[i])+t,tab===i?'active':'')).join('')}</nav>
  <div class="tools">${btn('manage',icon('box')+'<span>进度管理</span>','','管理进度')}
  ${btn('theme',icon(dark?'sun':'moon'),'square',dark?'切换浅色主题':'切换深色主题')}</div></div>`;
